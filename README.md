@@ -46,7 +46,7 @@ What [iCode](https://github.com/itzmejanak/iCode) looks like now: its pages, she
 ### Assistant
 
 <table>
-<tr><td align="center" valign="top"><a href="tools/assistant/chat/README.md"><img src="tools/assistant/chat/default.webp" alt="Chat" width="200"></a><br>Chat</td></tr>
+<tr><td align="center" valign="top"><a href="tools/assistant/chat/README.md"><img src="tools/assistant/chat/default.webp" alt="Chat (4)" width="200"></a><br>Chat (4)</td><td align="center" valign="top"><a href="tools/assistant/live-voice/README.md"><img src="tools/assistant/live-voice/fails/key-refused.webp" alt="Live voice (2)" width="200"></a><br>Live voice (2)</td><td align="center" valign="top"><a href="tools/assistant/floating-panel/README.md"><img src="tools/assistant/floating-panel/voice-fails/key-refused.webp" alt="Floating panel (4)" width="200"></a><br>Floating panel (4)</td></tr>
 </table>
 
 
