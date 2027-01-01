@@ -5,7 +5,8 @@
 Last changed with iCode 1.5.1 at [`c84bb792`](https://github.com/itzmejanak/iCode/commit/c84bb792a4b02eb60408180838e0cb6b944806c8) and the work after it, 2027-01-01.
 
 <table>
-<tr><td align="center" valign="top"><a href="default.webp"><img src="default.webp" alt="Default" width="200"></a><br>Default</td></tr>
+<tr><td align="center" valign="top"><a href="default.webp"><img src="default.webp" alt="Default" width="200"></a><br>Default</td><td align="center" valign="top"><a href="empty.webp"><img src="empty.webp" alt="Empty" width="200"></a><br>Empty</td><td align="center" valign="top"><a href="loading.webp"><img src="loading.webp" alt="Loading" width="200"></a><br>Loading</td><td align="center" valign="top"><a href="search.webp"><img src="search.webp" alt="Search" width="200"></a><br>Search</td></tr>
+<tr><td align="center" valign="top"><a href="sheet.webp"><img src="sheet.webp" alt="Sheet" width="200"></a><br>Sheet</td><td align="center" valign="top"><a href="new.webp"><img src="new.webp" alt="New" width="200"></a><br>New</td><td align="center" valign="top"><a href="name-taken.webp"><img src="name-taken.webp" alt="Name taken" width="200"></a><br>Name taken</td></tr>
 </table>
 
 

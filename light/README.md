@@ -14,14 +14,14 @@
 ### Home
 
 <table>
-<tr><td align="center" valign="top"><a href="entry/home/launcher/README.md"><img src="entry/home/launcher/default.webp" alt="Launcher (8)" width="200"></a><br>Launcher (8)</td><td align="center" valign="top"><a href="entry/home/launcher-empty/README.md"><img src="entry/home/launcher-empty/default.webp" alt="Launcher empty" width="200"></a><br>Launcher empty</td><td align="center" valign="top"><a href="entry/home/notifications/README.md"><img src="entry/home/notifications/default.webp" alt="Notifications" width="200"></a><br>Notifications</td><td align="center" valign="top"><a href="entry/home/downloads/README.md"><img src="entry/home/downloads/default.webp" alt="Downloads" width="200"></a><br>Downloads</td></tr>
+<tr><td align="center" valign="top"><a href="entry/home/launcher/README.md"><img src="entry/home/launcher/default.webp" alt="Launcher (14)" width="200"></a><br>Launcher (14)</td><td align="center" valign="top"><a href="entry/home/notifications/README.md"><img src="entry/home/notifications/default.webp" alt="Notifications (5)" width="200"></a><br>Notifications (5)</td><td align="center" valign="top"><a href="entry/home/downloads/README.md"><img src="entry/home/downloads/default.webp" alt="Downloads" width="200"></a><br>Downloads</td></tr>
 </table>
 
 
 ### Workspaces
 
 <table>
-<tr><td align="center" valign="top"><a href="entry/workspaces/workspaces/README.md"><img src="entry/workspaces/workspaces/default.webp" alt="Workspaces (2)" width="200"></a><br>Workspaces (2)</td><td align="center" valign="top"><a href="entry/workspaces/choose-where/README.md"><img src="entry/workspaces/choose-where/default.webp" alt="Choose where" width="200"></a><br>Choose where</td><td align="center" valign="top"><a href="entry/workspaces/clone-repository/README.md"><img src="entry/workspaces/clone-repository/default.webp" alt="Clone repository" width="200"></a><br>Clone repository</td><td align="center" valign="top"><a href="entry/workspaces/clone-progress/README.md"><img src="entry/workspaces/clone-progress/default.webp" alt="Clone progress" width="200"></a><br>Clone progress</td></tr>
+<tr><td align="center" valign="top"><a href="entry/workspaces/files/README.md"><img src="entry/workspaces/files/default.webp" alt="Files (44)" width="200"></a><br>Files (44)</td><td align="center" valign="top"><a href="entry/workspaces/from-this-phone/README.md"><img src="entry/workspaces/from-this-phone/default.webp" alt="From this phone (12)" width="200"></a><br>From this phone (12)</td><td align="center" valign="top"><a href="entry/workspaces/clone-repository/README.md"><img src="entry/workspaces/clone-repository/default.webp" alt="Clone repository (17)" width="200"></a><br>Clone repository (17)</td></tr>
 </table>
 
 
