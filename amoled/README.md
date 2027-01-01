@@ -140,12 +140,12 @@
 ### Parts
 
 <table>
-<tr><td align="center" valign="top"><a href="kit/parts/parts/README.md"><img src="kit/parts/parts/rows.webp" alt="Parts (10)" width="200"></a><br>Parts (10)</td></tr>
+<tr><td align="center" valign="top"><a href="kit/parts/parts/README.md"><img src="kit/parts/parts/rows.webp" alt="Parts (12)" width="200"></a><br>Parts (12)</td></tr>
 </table>
 
 
 ### Sheets
 
 <table>
-<tr><td align="center" valign="top"><a href="kit/sheets/sheets/README.md"><img src="kit/sheets/sheets/item.webp" alt="Sheets (4)" width="200"></a><br>Sheets (4)</td></tr>
+<tr><td align="center" valign="top"><a href="kit/sheets/sheets/README.md"><img src="kit/sheets/sheets/item.webp" alt="Sheets (8)" width="200"></a><br>Sheets (8)</td></tr>
 </table>
