@@ -2,7 +2,7 @@
 
 [All pages](../../../README.md) · Entry · Workspaces · Light · [Dark](../../../../dark/entry/workspaces/clone-repository/README.md) · [AMOLED](../../../../amoled/entry/workspaces/clone-repository/README.md)
 
-Last changed with iCode 1.5.1 at [`c84bb792`](https://github.com/itzmejanak/iCode/commit/c84bb792a4b02eb60408180838e0cb6b944806c8) and the work after it, 2027-01-01.
+Last changed with iCode 1.5.1 at [`c84bb792`](https://github.com/itzmejanak/iCode/commit/c84bb792a4b02eb60408180838e0cb6b944806c8), 2027-01-01.
 
 <table>
 <tr><td align="center" valign="top"><a href="default.webp"><img src="default.webp" alt="Default" width="200"></a><br>Default</td><td align="center" valign="top"><a href="typed.webp"><img src="typed.webp" alt="Typed" width="200"></a><br>Typed</td><td align="center" valign="top"><a href="name-taken.webp"><img src="name-taken.webp" alt="Name taken" width="200"></a><br>Name taken</td><td align="center" valign="top"><a href="in-a-workspace.webp"><img src="in-a-workspace.webp" alt="In a workspace" width="200"></a><br>In a workspace</td></tr>

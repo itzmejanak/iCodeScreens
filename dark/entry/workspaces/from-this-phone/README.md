@@ -2,7 +2,7 @@
 
 [All pages](../../../README.md) · Entry · Workspaces · Dark · [Light](../../../../light/entry/workspaces/from-this-phone/README.md) · [AMOLED](../../../../amoled/entry/workspaces/from-this-phone/README.md)
 
-Last changed with iCode 1.5.1 at [`c84bb792`](https://github.com/itzmejanak/iCode/commit/c84bb792a4b02eb60408180838e0cb6b944806c8) and the work after it, 2027-01-01.
+Last changed with iCode 1.5.1 at [`c84bb792`](https://github.com/itzmejanak/iCode/commit/c84bb792a4b02eb60408180838e0cb6b944806c8), 2027-01-01.
 
 <table>
 <tr><td align="center" valign="top"><a href="default.webp"><img src="default.webp" alt="Default" width="200"></a><br>Default</td><td align="center" valign="top"><a href="folder.webp"><img src="folder.webp" alt="Folder" width="200"></a><br>Folder</td><td align="center" valign="top"><a href="packed.webp"><img src="packed.webp" alt="Packed" width="200"></a><br>Packed</td><td align="center" valign="top"><a href="empty.webp"><img src="empty.webp" alt="Empty" width="200"></a><br>Empty</td></tr>
