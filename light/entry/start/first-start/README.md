@@ -2,7 +2,7 @@
 
 [All pages](../../../README.md) · Entry · Start · Light · [Dark](../../../../dark/entry/start/first-start/README.md) · [AMOLED](../../../../amoled/entry/start/first-start/README.md)
 
-Last changed with iCode 1.5.1 at [`0afe50a4`](https://github.com/itzmejanak/iCode/commit/0afe50a49436387f14bc62185d65cb0c640069b3) and the work after it, 2027-01-01.
+Last changed with iCode 1.5.1 at [`8124e9e4`](https://github.com/itzmejanak/iCode/commit/8124e9e4f57bbeb373633ecc28497ae2c4fc423b) and the work after it, 2027-01-01.
 
 <table>
 <tr><td align="center" valign="top"><a href="assistant.webp"><img src="assistant.webp" alt="Assistant" width="200"></a><br>Assistant</td><td align="center" valign="top"><a href="running.webp"><img src="running.webp" alt="Running" width="200"></a><br>Running</td><td align="center" valign="top"><a href="getting-ready.webp"><img src="getting-ready.webp" alt="Getting ready" width="200"></a><br>Getting ready</td></tr>

@@ -126,3 +126,26 @@
 <table>
 <tr><td align="center" valign="top"><a href="recovery/files/changed-outside/README.md"><img src="recovery/files/changed-outside/default.webp" alt="Changed outside" width="200"></a><br>Changed outside</td><td align="center" valign="top"><a href="recovery/files/unsaved-work/README.md"><img src="recovery/files/unsaved-work/default.webp" alt="Unsaved work" width="200"></a><br>Unsaved work</td></tr>
 </table>
+
+
+## Kit
+
+### Pages
+
+<table>
+<tr><td align="center" valign="top"><a href="kit/pages/frame/README.md"><img src="kit/pages/frame/workspace.webp" alt="Frame (7)" width="200"></a><br>Frame (7)</td></tr>
+</table>
+
+
+### Parts
+
+<table>
+<tr><td align="center" valign="top"><a href="kit/parts/parts/README.md"><img src="kit/parts/parts/rows.webp" alt="Parts (10)" width="200"></a><br>Parts (10)</td></tr>
+</table>
+
+
+### Sheets
+
+<table>
+<tr><td align="center" valign="top"><a href="kit/sheets/sheets/README.md"><img src="kit/sheets/sheets/item.webp" alt="Sheets (4)" width="200"></a><br>Sheets (4)</td></tr>
+</table>

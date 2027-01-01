@@ -2,7 +2,7 @@
 
 [All pages](../../../README.md) · Settings · Assistant · Light · [Dark](../../../../dark/settings/assistant/voice/README.md) · [AMOLED](../../../../amoled/settings/assistant/voice/README.md)
 
-Last changed with iCode 1.5.1 at [`0afe50a4`](https://github.com/itzmejanak/iCode/commit/0afe50a49436387f14bc62185d65cb0c640069b3) and the work after it, 2027-01-01.
+Last changed with iCode 1.5.1 at [`8124e9e4`](https://github.com/itzmejanak/iCode/commit/8124e9e4f57bbeb373633ecc28497ae2c4fc423b) and the work after it, 2027-01-01.
 
 <table>
 <tr><td align="center" valign="top"><a href="default.webp"><img src="default.webp" alt="Default" width="200"></a><br>Default</td><td align="center" valign="top"><a href="own-voice.webp"><img src="own-voice.webp" alt="Own voice" width="200"></a><br>Own voice</td><td align="center" valign="top"><a href="own-voice-playing.webp"><img src="own-voice-playing.webp" alt="Own voice playing" width="200"></a><br>Own voice playing</td><td align="center" valign="top"><a href="large-text.webp"><img src="large-text.webp" alt="Large text" width="200"></a><br>Large text</td></tr>
