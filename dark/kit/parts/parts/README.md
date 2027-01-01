@@ -2,7 +2,7 @@
 
 [All pages](../../../README.md) · Kit · Parts · Dark · [Light](../../../../light/kit/parts/parts/README.md) · [AMOLED](../../../../amoled/kit/parts/parts/README.md)
 
-Last changed with iCode 1.5.1 at [`8124e9e4`](https://github.com/itzmejanak/iCode/commit/8124e9e4f57bbeb373633ecc28497ae2c4fc423b) and the work after it, 2027-01-01.
+Last changed with iCode 1.5.1 at [`c84bb792`](https://github.com/itzmejanak/iCode/commit/c84bb792a4b02eb60408180838e0cb6b944806c8) and the work after it, 2027-01-01.
 
 <table>
 <tr><td align="center" valign="top"><a href="rows.webp"><img src="rows.webp" alt="Rows" width="200"></a><br>Rows</td><td align="center" valign="top"><a href="rows-large.webp"><img src="rows-large.webp" alt="Rows large" width="200"></a><br>Rows large</td><td align="center" valign="top"><a href="lines.webp"><img src="lines.webp" alt="Lines" width="200"></a><br>Lines</td><td align="center" valign="top"><a href="lines-large.webp"><img src="lines-large.webp" alt="Lines large" width="200"></a><br>Lines large</td></tr>
